@@ -1,16 +1,25 @@
-## Hi there 👋
+### Salut 👋, moi c'est MEGUIFO Lareine
 
-<!--
-**meguifokiri-cpu/meguifokiri-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="850" height="350" alt="banner" src="https://github.com/user-attachments/assets/f9295938-49dd-46a9-b770-4077099523eb" />
+
+
+
+
+
+
+
+
+
+
+
+🧑‍💻 À propos de moi
+
+* 🎓 Master 1 en DATA & IA à Campus Ynov
+* 🤖 Je me spécialise en machine Learning et analyse de données
+* 💡 Curieux de nature, j'explore **l'IA, la data visualisation et le MLOps**
+* ⚡ J'aime transformer les idées en **projets concrets et fonctionnels**
+* 🌱 En ce moment, j'apprends **ChromaDB, MongoDB,Llamaindex, modele embeddig et llama(LLM)**
+* 📫 Contact : meguifolareine@gmail.com
