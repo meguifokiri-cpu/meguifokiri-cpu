@@ -17,9 +17,9 @@
 
 🧑‍💻 À propos de moi
 
-* 🎓 Master 1 en DATA & IA à Campus Ynov
-* 🤖 Je me spécialise en machine Learning et analyse de données
-* 💡 Curieux de nature, j'explore **l'IA, la data visualisation et le MLOps**
+* 🎓 Master 1 en DATA & IA à ESGI
+* 🤖 Je me spécialise en machine Learning; analyse de données et deep learning
+* 💡 Curieux de nature, j'explore **l'IA, la data visualisation et le MLOps, Systeme argentic(IA)**
 * ⚡ J'aime transformer les idées en **projets concrets et fonctionnels**
 * 🌱 En ce moment, j'apprends **ChromaDB, MongoDB,Llamaindex, modele embeddig et llama(LLM)**
 * 📫 Contact : meguifolareine@gmail.com
